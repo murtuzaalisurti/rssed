@@ -1294,5 +1294,9 @@
   {
     "id": "01a077b8-aee2-7101-ba32-ecc9828eb7d3",
     "url": "https://bcantrill.dtrace.org/index.xml"
+  },
+  {
+    "id": "01a299db-fe45-779d-88a7-0fcfa53c59dd",
+    "url": "https://anriku.com/en/patterns/feed.xml"
   }
 ]
